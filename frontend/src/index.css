@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Design tokens ─────────────────────────────────────────── */
+:root {
+  --bg:         #09090B;
+  --bg-surface: #111115;
+  --bg-raised:  #1A1A20;
+  --border:     #26262C;
+  --border-2:   #32323A;
+  --text:       #F4F4F5;
+  --text-2:     #A1A1AA;
+  --text-3:     #828290;
+  --accent:     #C8FF3E;
+  --accent-rgb: 200 255 62;
+  --accent-fg:  #09090B;
+
+  /* Semantic state colors */
+  --danger:      #F87171;
+  --danger-rgb:  248 113 113;
+  --success:     #4ADE80;
+  --success-rgb: 74 222 128;
+  --warning:     #EAB308;
+}
+
+/* ── Base reset ────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root { min-height: 100svh; }
+
+h1, h2, h3 { margin: 0; }
+p { margin: 0; }
+a { text-decoration: none; color: inherit; }
+
+/* ── Focus ─────────────────────────────────────────────────── */
+/* Keyboard-visible focus ring. The offset keeps it readable even on
+   accent-colored controls (the ring sits on the surface behind). */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ── Animations ────────────────────────────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes typingPulse {
+  0%, 60%, 100% { opacity: 0.25; }
+  30%           { opacity: 1;    }
+}
+
+.anim-fade-up { animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) both; }
+.anim-fade-in { animation: fadeIn 0.4s ease both; }
+.typing-dot   { animation: typingPulse 1.2s ease-in-out infinite; }
+
+/* ── Background grid ───────────────────────────────────────── */
+.bg-grid {
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* ── Custom scrollbar ──────────────────────────────────────── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 3px; }

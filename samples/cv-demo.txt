@@ -1,0 +1,16 @@
+Léa Dupont
+Étudiante Epitech B3
+lea.dupont@epitech.eu
+
+Compétences techniques
+- Langages : TypeScript, Python, JavaScript
+- Frontend : React, Tailwind CSS, Vite
+- Backend : Node.js, Express, PostgreSQL, Prisma
+- DevOps : Docker, GitHub Actions
+- Tests : Jest, Playwright
+
+Expériences
+- Stage Tek2 chez Capgemini — refonte d'un dashboard interne en React
+- Projets Epitech — agrégateur d'emplois Jobryx (stack TypeScript)
+
+Langues : Français (natif), Anglais (C1)

@@ -1,0 +1,79 @@
+{
+  "totalCount": 5,
+  "values": [
+    {
+      "id": "wld-fixture-001",
+      "title": "Développeur Backend Node.js",
+      "descriptionPreview": "Rejoignez notre équipe pour construire des APIs Node.js performantes. Stack : NestJS, TypeScript, PostgreSQL, Redis. Vous travaillerez sur des services à fort trafic et participerez aux décisions d'architecture.",
+      "contractTypes": ["fulltime"],
+      "details": {
+        "remotePolicy": { "frequency": "hybrid", "daysPerWeek": 2 },
+        "salary": { "currency": "EUR", "min": 50, "max": 65, "recurrence": "year" }
+      },
+      "smallCompany": { "companyName": "Algolia" },
+      "formattedPlaces": ["Paris, France"],
+      "skillsList": [{ "name": "Node.js" }, { "name": "TypeScript" }, { "name": "PostgreSQL" }],
+      "publishDate": 1714291200000000,
+      "seoAlias": "algolia-developpeur-backend-nodejs"
+    },
+    {
+      "id": "wld-fixture-002",
+      "title": "Stage Data Science",
+      "descriptionPreview": "Stage 6 mois équipe Data Science. Mise en production de modèles ML, A/B testing, instrumentation. Python, scikit-learn, MLflow.",
+      "contractTypes": ["internship"],
+      "details": {
+        "remotePolicy": { "frequency": "fullRemote" },
+        "salary": { "currency": "EUR", "min": 1300, "max": 1500, "recurrence": "month" }
+      },
+      "smallCompany": { "companyName": "Criteo" },
+      "formattedPlaces": ["Paris, France"],
+      "skillsList": [{ "name": "Python" }, { "name": "Scikit-learn" }, { "name": "MLflow" }],
+      "publishDate": 1714204800000000,
+      "seoAlias": "criteo-stage-data-science"
+    },
+    {
+      "id": "wld-fixture-003",
+      "title": "Lead DevOps Kubernetes",
+      "descriptionPreview": "Lead DevOps pour piloter la migration vers Kubernetes. Terraform, ArgoCD, observabilité Datadog. Équipe expérimentée, infrastructure critique.",
+      "contractTypes": ["fulltime"],
+      "details": {
+        "remotePolicy": { "frequency": "hybrid", "daysPerWeek": 3 },
+        "salary": { "currency": "EUR", "min": 70, "max": 90, "recurrence": "year" }
+      },
+      "smallCompany": { "companyName": "Doctolib" },
+      "formattedPlaces": ["Levallois-Perret, France"],
+      "skillsList": [{ "name": "Kubernetes" }, { "name": "Terraform" }, { "name": "ArgoCD" }],
+      "publishDate": 1714118400000000,
+      "seoAlias": "doctolib-lead-devops-kubernetes"
+    },
+    {
+      "id": "wld-fixture-004",
+      "title": "Alternance Cybersécurité Cloud",
+      "descriptionPreview": "Alternance 12-24 mois équipe sécurité cloud. Pentest infra AWS, hardening, threat modeling. Encadrement par RSSI.",
+      "contractTypes": ["apprenticeship"],
+      "details": {
+        "remotePolicy": { "frequency": "onsite" }
+      },
+      "smallCompany": { "companyName": "OvhCloud" },
+      "formattedPlaces": ["Roubaix, France"],
+      "skillsList": [{ "name": "AWS" }, { "name": "Pentest" }, { "name": "Sécurité" }],
+      "publishDate": 1714032000000000,
+      "seoAlias": "ovhcloud-alternance-cybersecurite-cloud"
+    },
+    {
+      "id": "wld-fixture-005",
+      "title": "Freelance Mobile React Native",
+      "descriptionPreview": "Mission freelance 4 mois pour développer une feature critique sur une app mobile React Native. Stack TS + Detox + Sentry.",
+      "contractTypes": ["freelance"],
+      "details": {
+        "remotePolicy": { "frequency": "fullRemote" },
+        "salary": { "currency": "EUR", "min": 550, "max": 600, "recurrence": "day" }
+      },
+      "smallCompany": { "companyName": "Back Market" },
+      "formattedPlaces": ["Remote, France"],
+      "skillsList": [{ "name": "React Native" }, { "name": "TypeScript" }, { "name": "Detox" }],
+      "publishDate": 1713945600000000,
+      "seoAlias": "back-market-freelance-mobile-react-native"
+    }
+  ]
+}

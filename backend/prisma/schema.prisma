@@ -1,0 +1,84 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "linux-musl-openssl-3.0.x"]
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// ─── Enums ────────────────────────────────────────────────────────────────────
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum ContractType {
+  CDI
+  STAGE
+  ALTERNANCE
+  FREELANCE
+}
+
+// ─── Models ───────────────────────────────────────────────────────────────────
+
+model User {
+  id            String   @id @default(uuid())
+  email         String   @unique
+  username      String   @unique
+  password_hash String
+  role          Role     @default(USER)
+  is_active     Boolean  @default(true)
+  created_at    DateTime @default(now())
+  resume        Resume?
+
+  @@index([email])
+}
+
+model Offer {
+  id          String       @id @default(uuid())
+  title       String
+  company     String
+  description String       @default("")
+  location    String
+  work_mode   String
+  contract    ContractType
+  salary      String?
+  tags        String[]
+  score       Int          @default(0)
+  is_active   Boolean      @default(true)
+  source      String?
+  source_url  String?
+  posted_at   DateTime
+  created_at  DateTime     @default(now())
+
+  @@index([contract])
+  @@index([is_active])
+  @@index([is_active, posted_at(sort: Desc)])
+  @@index([location])
+}
+
+model Resume {
+  id          String   @id @default(uuid())
+  user_id     String   @unique
+  user        User     @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  filename    String
+  skills      String[]
+  uploaded_at DateTime @default(now())
+}
+
+model AuditLog {
+  id         String   @id @default(uuid())
+  actor_id   String
+  action     String
+  target     String?
+  ip         String?
+  created_at DateTime @default(now())
+
+  @@index([actor_id])
+  @@index([action])
+  @@index([created_at(sort: Desc)])
+}
